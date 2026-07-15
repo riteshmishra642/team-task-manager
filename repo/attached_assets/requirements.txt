@@ -1,0 +1,243 @@
+Create a modern, production-ready full-stack web application called Team Task Manager.
+
+Tech Stack:
+
+Frontend: React + Vite + Tailwind CSS
+Backend: Node.js + Express
+Database: MongoDB with Mongoose
+Authentication: JWT-based auth
+Deployment ready for Railway
+Use clean folder structure and environment variables
+Create responsive UI with modern dashboard design
+
+Main Goal:
+Build a collaborative task management system where users can create projects, manage teams, assign tasks, and track progress with role-based access control (Admin / Member).
+
+====================================
+FEATURE REQUIREMENTS
+Authentication System
+Signup/Login pages
+JWT authentication
+Password hashing using bcrypt
+Protected routes
+Store token securely
+Logout functionality
+
+User fields:
+
+name
+email
+password
+role (Admin or Member)
+
+====================================
+
+Role-Based Access Control
+Admin can:
+Create projects
+Add/remove team members
+Create/edit/delete tasks
+Assign tasks
+View all tasks and analytics
+
+Member can:
+
+View assigned projects
+Update task status
+View dashboard
+Cannot delete projects
+
+====================================
+
+Project Management
+Project fields:
+title
+description
+createdBy
+members[]
+status
+createdAt
+
+Features:
+
+Create project
+Edit project
+Delete project
+Invite/add members
+View project details
+Project cards UI
+
+====================================
+
+Task Management
+Task fields:
+title
+description
+priority (Low/Medium/High)
+dueDate
+status (Todo/In Progress/Completed)
+assignedTo
+projectId
+createdBy
+
+Features:
+
+Create task
+Assign task to members
+Update task status
+Edit/Delete task
+Filter tasks
+Overdue task indicator
+Drag-and-drop Kanban board if possible
+
+====================================
+
+Dashboard
+Dashboard should contain:
+Total projects
+Total tasks
+Completed tasks
+Pending tasks
+Overdue tasks
+Charts/analytics
+Recent activity section
+
+Use beautiful cards and charts.
+
+====================================
+
+Database Relationships
+Implement proper MongoDB relationships:
+User ↔ Projects
+Project ↔ Tasks
+User ↔ Assigned Tasks
+
+Use Mongoose schemas with validation.
+
+====================================
+
+REST API
+Create complete REST APIs:
+
+Auth:
+
+POST /api/auth/signup
+POST /api/auth/login
+
+Projects:
+
+GET /api/projects
+POST /api/projects
+PUT /api/projects/:id
+DELETE /api/projects/:id
+
+Tasks:
+
+GET /api/tasks
+POST /api/tasks
+PUT /api/tasks/:id
+DELETE /api/tasks/:id
+
+====================================
+
+Frontend Pages
+Create these pages:
+Login
+Signup
+Dashboard
+Projects
+Single Project
+Tasks
+Profile
+404 page
+
+Use:
+
+React Router
+Axios
+Context API or Redux
+Toast notifications
+Loading spinners
+Protected routing
+
+====================================
+
+UI/UX
+Design should be:
+Professional
+Interview-level quality
+Modern dark/light theme
+Smooth animations
+Mobile responsive
+Sidebar navigation
+Navbar with user profile
+
+Use Tailwind CSS and optionally shadcn/ui.
+
+====================================
+
+Validation & Security
+Input validation on frontend and backend
+JWT middleware
+Error handling middleware
+Prevent unauthorized access
+Clean API responses
+
+====================================
+
+Deployment Configuration
+Make project fully deployable on Railway:
+Add railway.json if needed
+Add start scripts
+Configure environment variables
+MongoDB Atlas support
+Production build setup
+
+====================================
+
+README
+Generate a professional README.md including:
+Project overview
+Features
+Tech stack
+Installation steps
+Environment variables
+API endpoints
+Deployment steps for Railway
+Screenshots placeholders
+
+====================================
+
+BONUS FEATURES (if possible)
+Email invitations
+Real-time updates with Socket.io
+Activity logs
+File attachments
+Search and filtering
+Dark mode toggle
+
+====================================
+
+IMPORTANT
+Generate complete working code
+Include frontend + backend
+Include package.json files
+Include proper folder structure
+Include sample .env.example
+Include comments where necessary
+Avoid placeholder code
+Make everything functional
+Ensure APIs connect correctly
+Make UI polished and attractive
+
+====================================
+
+FINAL OUTPUT REQUIRED
+Generate:
+Full project structure
+All source code files
+Setup instructions
+Railway deployment instructions
+Ready-to-run application
+
+The application should look like a real SaaS productivity platform similar to Trello/Asana/ClickUp with a professional dashboard and polished UI.
